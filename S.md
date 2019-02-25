@@ -1,3 +1,14 @@
+## Sanity check
+
+### Rationale
+
+The term "sanity check" can be considered [ableist language](https://en.wikipedia.org/wiki/Ableism).
+
+### Alternatives
+
+* Confidence check
+* Sense check
+
 ## Slave
 
 _See also: [Master](m#master)_

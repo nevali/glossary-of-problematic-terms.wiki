@@ -1,5 +1,3 @@
-# Terminology beginning with "M"
-
 ## Master
 
 _See also: [Slave](s#slave)_

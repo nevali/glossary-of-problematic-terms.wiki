@@ -1,6 +1,6 @@
 ## Slave
 
-_See also: [Master](m#slave)_
+_See also: [Master](m#master)_
 
 ### Rationale
 
